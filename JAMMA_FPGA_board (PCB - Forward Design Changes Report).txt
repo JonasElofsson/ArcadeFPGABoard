@@ -1,0 +1,24 @@
+Forward Design Changes Report
+-----------------------------
+
+Report File    : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Forward Design Changes Report).txt
+Report Written : Sunday, November 15, 2015
+Design Path    : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
+Design Title   : 
+Created        : 2015-11-15 16:07:01
+Last Saved     : 2015-11-15 21:37:19
+Editing Time   : 341 min
+Units          : thou (precision 2)
+
+Added component reference "C13" of component "Capacitor", package "0805".
+
+Connected pin "C13-1" to net "N0115".
+Connected pin "C13-2" to net "0V".
+
+Net "N0069" changed from net class "Power" to net class "Signal".
+
+Net N0095 renamed to N0148
+Net N0101 renamed to N0156
+
+
+End Of Report.

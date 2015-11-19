@@ -2,23 +2,85 @@ Forward Design Changes Report
 -----------------------------
 
 Report File    : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Forward Design Changes Report).txt
-Report Written : Sunday, November 15, 2015
+Report Written : Thursday, November 19, 2015
+Project Path   : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path    : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title   : 
 Created        : 2015-11-15 16:07:01
-Last Saved     : 2015-11-15 21:37:19
-Editing Time   : 341 min
+Last Saved     : 2015-11-17 21:53:37
+Editing Time   : 2127 min
 Units          : thou (precision 2)
 
-Added component reference "C13" of component "Capacitor", package "0805".
+Added net "DATA0".
+Added net "DCLK".
+Added net "nCSO".
+Added net "ASDO".
+Added net "nSTATUS".
+Added net "nCONFIG".
+Added net "nCE".
+Added net "CONF_DONE".
 
-Connected pin "C13-1" to net "N0115".
-Connected pin "C13-2" to net "0V".
+Added component reference "D1" of component "BAS70_05", package "SOT23".
+Added component reference "D2" of component "BAS70_05", package "SOT23".
+Added component reference "C15" of component "Capacitor", package "0805".
+Added component reference "C16" of component "Capacitor", package "0805".
+Added component reference "C17" of component "Capacitor", package "0805".
+Added component reference "C18" of component "Capacitor", package "0805".
+Added component reference "IC3" of component "EPCS16", package "SO".
+Added component reference "CONN2" of component "10pin connector", package "USER".
+Added component reference "R4" of component "R", package "0805".
+Added component reference "R5" of component "R", package "0805".
+Added component reference "R6" of component "R", package "0805".
+Added component reference "R7" of component "R", package "0805".
 
-Net "N0069" changed from net class "Power" to net class "Signal".
-
-Net N0095 renamed to N0148
-Net N0101 renamed to N0156
+Connected pin "IC1-67" to net "ASDO".
+Connected pin "IC1-90" to net "nCSO".
+Connected pin "IC1-204" to net "nSTATUS".
+Connected pin "IC1-200" to net "DCLK".
+Connected pin "IC1-199" to net "DATA0".
+Connected pin "IC1-203" to net "nCONFIG".
+Connected pin "IC1-223" to net "nCE".
+Connected pin "IC1-260" to net "CONF_DONE".
+Connected pin "D1-1" to net "nCSO".
+Connected pin "D1-2" to net "DATA0".
+Connected pin "D1-3" to net "3v3".
+Connected pin "D2-1" to net "DCLK".
+Connected pin "D2-2" to net "ASDO".
+Connected pin "D2-3" to net "3v3".
+Connected pin "C15-1" to net "nCSO".
+Connected pin "C15-2" to net "0V".
+Connected pin "C16-1" to net "DATA0".
+Connected pin "C16-2" to net "0V".
+Connected pin "C17-1" to net "DCLK".
+Connected pin "C17-2" to net "0V".
+Connected pin "C18-1" to net "ASDO".
+Connected pin "C18-2" to net "0V".
+Connected pin "IC3-5" to net "ASDO".
+Connected pin "IC3-6" to net "DCLK".
+Connected pin "IC3-2" to net "DATA0".
+Connected pin "IC3-1" to net "nCSO".
+Connected pin "IC3-3" to net "3v3".
+Connected pin "IC3-7" to net "3v3".
+Connected pin "IC3-8" to net "3v3".
+Connected pin "IC3-4" to net "0V".
+Connected pin "CONN2-1" to net "DCLK".
+Connected pin "CONN2-2" to net "0V".
+Connected pin "CONN2-3" to net "CONF_DONE".
+Connected pin "CONN2-4" to net "3v3".
+Connected pin "CONN2-5" to net "nCONFIG".
+Connected pin "CONN2-6" to net "nCE".
+Connected pin "CONN2-7" to net "DATA0".
+Connected pin "CONN2-8" to net "nCSO".
+Connected pin "CONN2-9" to net "ASDO".
+Connected pin "CONN2-10" to net "0V".
+Connected pin "R4-1" to net "CONF_DONE".
+Connected pin "R4-2" to net "3v3".
+Connected pin "R5-1" to net "nCONFIG".
+Connected pin "R5-2" to net "3v3".
+Connected pin "R6-1" to net "nSTATUS".
+Connected pin "R6-2" to net "3v3".
+Connected pin "R7-1" to net "0V".
+Connected pin "R7-2" to net "nCE".
 
 
 End Of Report.

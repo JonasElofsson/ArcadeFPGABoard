@@ -1,15 +1,15 @@
 Schematic and PCB Check Report
 ------------------------------
 
-Report File    : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Schematic and PCB Check Report).txt
-Report Written : Thursday, November 19, 2015
-Project Path   : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
-Design Path    : Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
-Design Title   : 
-Created        : 2015-11-15 16:07:01
-Last Saved     : 2015-11-17 21:53:37
-Editing Time   : 2126 min
-Units          : thou (precision 2)
+Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Schematic and PCB Check Report).txt
+Report Written:     Tuesday, January 05, 2016
+Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
+Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
+Design Title:       
+Created:            2015-11-15 16:07:01
+Last Saved:         2016-01-05 20:25:03
+Editing Time:       4153 min
+Units:              thou (precision 2)
 
 
 Checking integrity of Schematic and Pcb designs in project "JAMMA_FPGA_board"

@@ -2,23 +2,429 @@ Forward Design Changes Report
 -----------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Forward Design Changes Report).txt
-Report Written:     Tuesday, January 05, 2016
+Report Written:     Wednesday, January 06, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-05 20:25:03
-Editing Time:       4153 min
+Last Saved:         2016-01-06 13:49:38
+Editing Time:       4652 min
 Units:              thou (precision 2)
 
-Connected pin "IC1-328" to net "BLUE_4".
-Connected pin "IC1-327" to net "BLUE_8".
-Connected pin "IC1-330" to net "BLUE_1".
-Connected pin "IC1-329" to net "BLUE_2".
-Connected pin "IC1-306" to net "BLUE_64".
-Connected pin "IC1-308" to net "BLUE_16".
-Connected pin "IC1-307" to net "BLUE_32".
-Connected pin "IC1-284" to net "BLUE_128".
+Added value "R=330" to component reference "R8".
+
+
+Added net "N0406".
+Added net "N0407".
+Added net "N0408".
+Added net "N0409".
+Added net "N0410".
+Added net "N0411".
+Added net "N0412".
+Added net "N0427".
+Added net "N0429".
+Added net "N0431".
+Added net "N0433".
+Added net "N0435".
+Added net "N0437".
+Added net "N0439".
+Added net "N0441".
+Added net "N0462".
+Added net "N0463".
+Added net "N0464".
+Added net "N0465".
+Added net "N0466".
+Added net "N0467".
+Added net "N0468".
+Added net "N0469".
+Added net "N0470".
+Added net "_P2_B5".
+Added net "_P2_B4".
+Added net "_P2_B3".
+Added net "_P2_B2".
+Added net "_P2_B1".
+Added net "_P2_RIGHT".
+Added net "_P2_LEFT".
+Added net "_P2_DOWN".
+Added net "_P2_UP".
+Added net "_P1_B5".
+Added net "_P1_B4".
+Added net "_P1_B3".
+Added net "_P1_B2".
+Added net "_P1_B1".
+Added net "_P1_RIGHT".
+Added net "_P1_LEFT".
+Added net "_P1_DOWN".
+Added net "_P1_UP".
+Added net "_P2_START".
+Added net "_P1_START".
+Added net "_COIN2".
+Added net "_COIN1".
+Added net "_TILT".
+Added net "_SERVICE".
+Added net "_TEST".
+
+Added component reference "R9" of component "R", package "0603".
+Added value "R=330" to component reference "R9".
+
+Added component reference "R10" of component "R", package "0603".
+Added value "R=330" to component reference "R10".
+
+Added component reference "R11" of component "R", package "0603".
+Added value "R=330" to component reference "R11".
+
+Added component reference "R12" of component "R", package "0603".
+Added value "R=330" to component reference "R12".
+
+Added component reference "R13" of component "R", package "0603".
+Added value "R=330" to component reference "R13".
+
+Added component reference "R14" of component "R", package "0603".
+Added value "R=330" to component reference "R14".
+
+Added component reference "R15" of component "R", package "0603".
+Added value "R=330" to component reference "R15".
+
+Added component reference "IC12" of component "PC817", package "SOP".
+Added component reference "IC13" of component "PC817", package "SOP".
+Added component reference "IC14" of component "PC817", package "SOP".
+Added component reference "IC15" of component "PC817", package "SOP".
+Added component reference "IC16" of component "PC817", package "SOP".
+Added component reference "IC17" of component "PC817", package "SOP".
+Added component reference "IC18" of component "PC817", package "SOP".
+Added component reference "IC19" of component "PC817", package "SOP".
+Added component reference "R16" of component "R", package "0603".
+Added value "R=330" to component reference "R16".
+
+Added component reference "R86" of component "R", package "0603".
+Added value "R=330" to component reference "R86".
+
+Added component reference "R87" of component "R", package "0603".
+Added value "R=330" to component reference "R87".
+
+Added component reference "R88" of component "R", package "0603".
+Added value "R=330" to component reference "R88".
+
+Added component reference "R89" of component "R", package "0603".
+Added value "R=330" to component reference "R89".
+
+Added component reference "R90" of component "R", package "0603".
+Added value "R=330" to component reference "R90".
+
+Added component reference "R91" of component "R", package "0603".
+Added value "R=330" to component reference "R91".
+
+Added component reference "R92" of component "R", package "0603".
+Added value "R=330" to component reference "R92".
+
+Added component reference "IC20" of component "PC817", package "SOP".
+Added component reference "IC21" of component "PC817", package "SOP".
+Added component reference "IC22" of component "PC817", package "SOP".
+Added component reference "IC23" of component "PC817", package "SOP".
+Added component reference "IC24" of component "PC817", package "SOP".
+Added component reference "IC25" of component "PC817", package "SOP".
+Added component reference "IC26" of component "PC817", package "SOP".
+Added component reference "IC27" of component "PC817", package "SOP".
+Added component reference "IC28" of component "PC817", package "SOP".
+Added component reference "R93" of component "R", package "0603".
+Added value "R=330" to component reference "R93".
+
+Added component reference "R94" of component "R", package "0603".
+Added value "R=330" to component reference "R94".
+
+Added component reference "R95" of component "R", package "0603".
+Added value "R=330" to component reference "R95".
+
+Added component reference "R96" of component "R", package "0603".
+Added value "R=330" to component reference "R96".
+
+Added component reference "R97" of component "R", package "0603".
+Added value "R=330" to component reference "R97".
+
+Added component reference "R98" of component "R", package "0603".
+Added value "R=330" to component reference "R98".
+
+Added component reference "R99" of component "R", package "0603".
+Added value "R=330" to component reference "R99".
+
+Added component reference "R100" of component "R", package "0603".
+Added value "R=330" to component reference "R100".
+
+Added component reference "R101" of component "R", package "0603".
+Added value "R=330" to component reference "R101".
+
+Added component reference "R102" of component "R", package "0603".
+Added value "R=4k7" to component reference "R102".
+
+Added component reference "R103" of component "R", package "0603".
+Added value "R=4k7" to component reference "R103".
+
+Added component reference "R104" of component "R", package "0603".
+Added value "R=4k7" to component reference "R104".
+
+Added component reference "R105" of component "R", package "0603".
+Added value "R=4k7" to component reference "R105".
+
+Added component reference "R106" of component "R", package "0603".
+Added value "R=4k7" to component reference "R106".
+
+Added component reference "R107" of component "R", package "0603".
+Added value "R=4k7" to component reference "R107".
+
+Added component reference "R108" of component "R", package "0603".
+Added value "R=4k7" to component reference "R108".
+
+Added component reference "R109" of component "R", package "0603".
+Added value "R=4k7" to component reference "R109".
+
+Added component reference "R110" of component "R", package "0603".
+Added value "R=4k7" to component reference "R110".
+
+Added component reference "R111" of component "R", package "0603".
+Added value "R=4k7" to component reference "R111".
+
+Added component reference "R112" of component "R", package "0603".
+Added value "R=4k7" to component reference "R112".
+
+Added component reference "R113" of component "R", package "0603".
+Added value "R=4k7" to component reference "R113".
+
+Added component reference "R114" of component "R", package "0603".
+Added value "R=4k7" to component reference "R114".
+
+Added component reference "R115" of component "R", package "0603".
+Added value "R=4k7" to component reference "R115".
+
+Added component reference "R116" of component "R", package "0603".
+Added value "R=4k7" to component reference "R116".
+
+Added component reference "R117" of component "R", package "0603".
+Added value "R=4k7" to component reference "R117".
+
+Added component reference "R118" of component "R", package "0603".
+Added value "R=4k7" to component reference "R118".
+
+Added component reference "R119" of component "R", package "0603".
+Added value "R=4k7" to component reference "R119".
+
+Added component reference "R120" of component "R", package "0603".
+Added value "R=4k7" to component reference "R120".
+
+Added component reference "R121" of component "R", package "0603".
+Added value "R=4k7" to component reference "R121".
+
+Added component reference "R122" of component "R", package "0603".
+Added value "R=4k7" to component reference "R122".
+
+Added component reference "R123" of component "R", package "0603".
+Added value "R=4k7" to component reference "R123".
+
+Added component reference "R124" of component "R", package "0603".
+Added value "R=4k7" to component reference "R124".
+
+Added component reference "R125" of component "R", package "0603".
+Added value "R=4k7" to component reference "R125".
+
+Added component reference "R126" of component "R", package "0603".
+Added value "R=4k7" to component reference "R126".
+
+
+Connected pin "IC4-3" to net "0V".
+Connected pin "IC4-4" to net "_TEST".
+Connected pin "IC5-1" to net "N0406".
+Connected pin "IC5-2" to net "J_SERVICE".
+Connected pin "IC5-3" to net "0V".
+Connected pin "IC5-4" to net "_SERVICE".
+Connected pin "IC6-1" to net "N0407".
+Connected pin "IC6-2" to net "J_TILT".
+Connected pin "IC6-3" to net "0V".
+Connected pin "IC6-4" to net "_TILT".
+Connected pin "IC7-1" to net "N0408".
+Connected pin "IC7-2" to net "J_COIN1".
+Connected pin "IC7-3" to net "0V".
+Connected pin "IC7-4" to net "_COIN1".
+Connected pin "IC8-1" to net "N0409".
+Connected pin "IC8-2" to net "J_COIN2".
+Connected pin "IC8-3" to net "0V".
+Connected pin "IC8-4" to net "_COIN2".
+Connected pin "IC9-1" to net "N0410".
+Connected pin "IC9-2" to net "J_P1_START".
+Connected pin "IC9-3" to net "0V".
+Connected pin "IC9-4" to net "_P1_START".
+Connected pin "IC10-1" to net "N0411".
+Connected pin "IC10-2" to net "J_P2_START".
+Connected pin "IC10-3" to net "0V".
+Connected pin "IC10-4" to net "_P2_START".
+Connected pin "IC11-1" to net "N0412".
+Connected pin "IC11-2" to net "J_P1_UP".
+Connected pin "IC11-3" to net "0V".
+Connected pin "IC11-4" to net "_P1_UP".
+Connected pin "R9-1" to net "5V".
+Connected pin "R9-2" to net "N0406".
+Connected pin "R10-1" to net "5V".
+Connected pin "R10-2" to net "N0407".
+Connected pin "R11-1" to net "5V".
+Connected pin "R11-2" to net "N0408".
+Connected pin "R12-1" to net "5V".
+Connected pin "R12-2" to net "N0409".
+Connected pin "R13-1" to net "5V".
+Connected pin "R13-2" to net "N0410".
+Connected pin "R14-1" to net "5V".
+Connected pin "R14-2" to net "N0411".
+Connected pin "R15-1" to net "5V".
+Connected pin "R15-2" to net "N0412".
+Connected pin "IC12-1" to net "N0427".
+Connected pin "IC12-2" to net "J_P1_DOWN".
+Connected pin "IC12-3" to net "0V".
+Connected pin "IC12-4" to net "_P1_DOWN".
+Connected pin "IC13-1" to net "N0429".
+Connected pin "IC13-2" to net "J_P1_LEFT".
+Connected pin "IC13-3" to net "0V".
+Connected pin "IC13-4" to net "_P1_LEFT".
+Connected pin "IC14-1" to net "N0431".
+Connected pin "IC14-2" to net "J_P1_RIGHT".
+Connected pin "IC14-3" to net "0V".
+Connected pin "IC14-4" to net "_P1_RIGHT".
+Connected pin "IC15-1" to net "N0433".
+Connected pin "IC15-2" to net "J_P1_B1".
+Connected pin "IC15-3" to net "0V".
+Connected pin "IC15-4" to net "_P1_B1".
+Connected pin "IC16-1" to net "N0435".
+Connected pin "IC16-2" to net "J_P1_B2".
+Connected pin "IC16-3" to net "0V".
+Connected pin "IC16-4" to net "_P1_B2".
+Connected pin "IC17-1" to net "N0437".
+Connected pin "IC17-2" to net "J_P1_B3".
+Connected pin "IC17-3" to net "0V".
+Connected pin "IC17-4" to net "_P1_B3".
+Connected pin "IC18-1" to net "N0439".
+Connected pin "IC18-2" to net "J_P1_B4".
+Connected pin "IC18-3" to net "0V".
+Connected pin "IC18-4" to net "_P1_B4".
+Connected pin "IC19-1" to net "N0441".
+Connected pin "IC19-2" to net "J_P1_B5".
+Connected pin "IC19-3" to net "0V".
+Connected pin "IC19-4" to net "_P1_B5".
+Connected pin "R16-1" to net "5V".
+Connected pin "R16-2" to net "N0427".
+Connected pin "R86-1" to net "5V".
+Connected pin "R86-2" to net "N0429".
+Connected pin "R87-1" to net "5V".
+Connected pin "R87-2" to net "N0431".
+Connected pin "R88-1" to net "5V".
+Connected pin "R88-2" to net "N0433".
+Connected pin "R89-1" to net "5V".
+Connected pin "R89-2" to net "N0435".
+Connected pin "R90-1" to net "5V".
+Connected pin "R90-2" to net "N0437".
+Connected pin "R91-1" to net "5V".
+Connected pin "R91-2" to net "N0439".
+Connected pin "R92-1" to net "5V".
+Connected pin "R92-2" to net "N0441".
+Connected pin "IC20-1" to net "N0462".
+Connected pin "IC20-2" to net "J_P2_UP".
+Connected pin "IC20-3" to net "0V".
+Connected pin "IC20-4" to net "_P2_UP".
+Connected pin "IC21-1" to net "N0463".
+Connected pin "IC21-2" to net "J_P2_DOWN".
+Connected pin "IC21-3" to net "0V".
+Connected pin "IC21-4" to net "_P2_DOWN".
+Connected pin "IC22-1" to net "N0464".
+Connected pin "IC22-2" to net "J_P2_LEFT".
+Connected pin "IC22-3" to net "0V".
+Connected pin "IC22-4" to net "_P2_LEFT".
+Connected pin "IC23-1" to net "N0465".
+Connected pin "IC23-2" to net "J_P2_RIGHT".
+Connected pin "IC23-3" to net "0V".
+Connected pin "IC23-4" to net "_P2_RIGHT".
+Connected pin "IC24-1" to net "N0466".
+Connected pin "IC24-2" to net "J_P2_B1".
+Connected pin "IC24-3" to net "0V".
+Connected pin "IC24-4" to net "_P2_B1".
+Connected pin "IC25-1" to net "N0467".
+Connected pin "IC25-2" to net "J_P2_B2".
+Connected pin "IC25-3" to net "0V".
+Connected pin "IC25-4" to net "_P2_B2".
+Connected pin "IC26-1" to net "N0468".
+Connected pin "IC26-2" to net "J_P2_B3".
+Connected pin "IC26-3" to net "0V".
+Connected pin "IC26-4" to net "_P2_B3".
+Connected pin "IC27-1" to net "N0469".
+Connected pin "IC27-2" to net "J_P2_B4".
+Connected pin "IC27-3" to net "0V".
+Connected pin "IC27-4" to net "_P2_B4".
+Connected pin "IC28-1" to net "N0470".
+Connected pin "IC28-2" to net "J_P2_B5".
+Connected pin "IC28-3" to net "0V".
+Connected pin "IC28-4" to net "_P2_B5".
+Connected pin "R93-1" to net "5V".
+Connected pin "R93-2" to net "N0462".
+Connected pin "R94-1" to net "5V".
+Connected pin "R94-2" to net "N0463".
+Connected pin "R95-1" to net "5V".
+Connected pin "R95-2" to net "N0464".
+Connected pin "R96-1" to net "5V".
+Connected pin "R96-2" to net "N0465".
+Connected pin "R97-1" to net "5V".
+Connected pin "R97-2" to net "N0466".
+Connected pin "R98-1" to net "5V".
+Connected pin "R98-2" to net "N0467".
+Connected pin "R99-1" to net "5V".
+Connected pin "R99-2" to net "N0468".
+Connected pin "R100-1" to net "5V".
+Connected pin "R100-2" to net "N0469".
+Connected pin "R101-1" to net "5V".
+Connected pin "R101-2" to net "N0470".
+Connected pin "R102-1" to net "_TEST".
+Connected pin "R102-2" to net "3v3".
+Connected pin "R103-1" to net "_SERVICE".
+Connected pin "R103-2" to net "3v3".
+Connected pin "R104-1" to net "_TILT".
+Connected pin "R104-2" to net "3v3".
+Connected pin "R105-1" to net "_COIN1".
+Connected pin "R105-2" to net "3v3".
+Connected pin "R106-1" to net "_COIN2".
+Connected pin "R106-2" to net "3v3".
+Connected pin "R107-1" to net "_P1_START".
+Connected pin "R107-2" to net "3v3".
+Connected pin "R108-1" to net "_P2_START".
+Connected pin "R108-2" to net "3v3".
+Connected pin "R109-1" to net "_P1_UP".
+Connected pin "R109-2" to net "3v3".
+Connected pin "R110-1" to net "_P1_DOWN".
+Connected pin "R110-2" to net "3v3".
+Connected pin "R111-1" to net "_P1_LEFT".
+Connected pin "R111-2" to net "3v3".
+Connected pin "R112-1" to net "_P1_RIGHT".
+Connected pin "R112-2" to net "3v3".
+Connected pin "R113-1" to net "_P1_B1".
+Connected pin "R113-2" to net "3v3".
+Connected pin "R114-1" to net "_P1_B2".
+Connected pin "R114-2" to net "3v3".
+Connected pin "R115-1" to net "_P1_B3".
+Connected pin "R115-2" to net "3v3".
+Connected pin "R116-1" to net "_P1_B4".
+Connected pin "R116-2" to net "3v3".
+Connected pin "R117-1" to net "_P1_B5".
+Connected pin "R117-2" to net "3v3".
+Connected pin "R118-1" to net "_P2_UP".
+Connected pin "R118-2" to net "3v3".
+Connected pin "R119-1" to net "_P2_DOWN".
+Connected pin "R119-2" to net "3v3".
+Connected pin "R120-1" to net "_P2_LEFT".
+Connected pin "R120-2" to net "3v3".
+Connected pin "R121-1" to net "_P2_RIGHT".
+Connected pin "R121-2" to net "3v3".
+Connected pin "R122-1" to net "_P2_B1".
+Connected pin "R122-2" to net "3v3".
+Connected pin "R123-1" to net "_P2_B2".
+Connected pin "R123-2" to net "3v3".
+Connected pin "R124-1" to net "_P2_B3".
+Connected pin "R124-2" to net "3v3".
+Connected pin "R125-1" to net "_P2_B4".
+Connected pin "R125-2" to net "3v3".
+Connected pin "R126-1" to net "_P2_B5".
+Connected pin "R126-2" to net "3v3".
 
 
 End Of Report.

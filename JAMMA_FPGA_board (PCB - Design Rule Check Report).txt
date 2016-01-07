@@ -2,13 +2,13 @@ Design Rule Check Report
 ------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Design Rule Check Report).txt
-Report Written:     Wednesday, January 06, 2016
+Report Written:     Thursday, January 07, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-06 22:52:07
-Editing Time:       5100 min
+Last Saved:         2016-01-07 14:57:03
+Editing Time:       5402 min
 Units:              thou (precision 2)
 
 
@@ -21,8 +21,16 @@ Pad to Shape error (P-C) at (11100.50 9671.00) on layer "Bottom Copper".
     Error between Component Pad U2.4 and Shape, Gap is 0.00 needs to be 10.00.
 Pad to Shape error (P-C) at (11102.50 10578.00) on layer "Bottom Copper".
     Error between Component Pad U3.4 and Shape, Gap is 0.00 needs to be 10.00.
+Pad to Board Error (P-B) between (8587.00 8447.00) and (8562.50 8447.00) on Layer "[All]".
+    Error between Component Pad CONN3.7 and Board, Gap is 22.00 needs to be 25.00.
+Pad to Board Error (P-B) between (8586.61 8042.67) and (8562.50 8042.67) on Layer "[All]".
+    Error between Component Pad CONN4.7 and Board, Gap is 21.61 needs to be 25.00.
+Component to Board error (Cm-B) at (8344.61 8092.67) on layer "[Top]".
+    CONN4.
+Component to Board error (Cm-B) at (8345.00 8397.00) on layer "[Bottom]".
+    CONN3.
 
-Number of errors found : 3
+Number of errors found : 7
 
 
 Settings

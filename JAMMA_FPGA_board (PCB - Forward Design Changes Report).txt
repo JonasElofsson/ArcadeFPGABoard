@@ -7,11 +7,11 @@ Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-07 14:57:03
-Editing Time:       5398 min
+Last Saved:         2016-01-07 16:52:40
+Editing Time:       5511 min
 Units:              thou (precision 2)
 
-Connected pin "IC1-217" to net "DP1_8".
+Connected pin "IC1-17" to net "CON5_19".
 
 
 End Of Report.

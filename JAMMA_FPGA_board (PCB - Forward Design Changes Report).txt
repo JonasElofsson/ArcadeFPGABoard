@@ -2,16 +2,40 @@ Forward Design Changes Report
 -----------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Forward Design Changes Report).txt
-Report Written:     Thursday, January 07, 2016
+Report Written:     Friday, January 08, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-07 18:56:45
-Editing Time:       5575 min
+Last Saved:         2016-01-08 23:48:06
+Editing Time:       5668 min
 Units:              thou (precision 2)
 
-Connected pin "IC1-43" to net "CON5_37".
+Disconnected pin "C24-2" from net "N0809".
+Disconnected pin "R147-1" from net "N0809".
+Disconnected pin "IC29-1" from net "N0809".
+Disconnected pin "C26-1" from net "N0809".
+Disconnected pin "IC30-5" from net "N0809".
+Disconnected pin "C29-2" from net "N0809".
+Disconnected pin "R151-2" from net "N0809".
+Disconnected pin "D6-2" from net "N0809".
+Disconnected pin "C31-1" from net "N0809".
+Disconnected pin "C34-1" from net "N0809".
+Disconnected pin "IC31-8" from net "N0809".
+
+Deleted net "N0809".
+
+Connected pin "C24-2" to net "12V".
+Connected pin "R147-1" to net "12V".
+Connected pin "IC29-1" to net "12V".
+Connected pin "C26-1" to net "12V".
+Connected pin "IC30-5" to net "12V".
+Connected pin "C29-2" to net "12V".
+Connected pin "R151-2" to net "12V".
+Connected pin "D6-2" to net "12V".
+Connected pin "C31-1" to net "12V".
+Connected pin "C34-1" to net "12V".
+Connected pin "IC31-8" to net "12V".
 
 
 End Of Report.

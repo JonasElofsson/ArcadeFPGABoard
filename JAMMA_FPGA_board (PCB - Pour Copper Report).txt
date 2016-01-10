@@ -7,13 +7,20 @@ Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-10 00:41:46
-Editing Time:       6614 min
+Last Saved:         2016-01-10 12:14:07
+Editing Time:       6717 min
 Units:              thou (precision 2)
 
-C12.1 at 9850.00,10025.00 has too few spokes (can fit 1, requires 2)
-Via at 10330.00,10344.00 has no thermal spokes
-Via at 11291.00,10337.00 has no thermal spokes
-Via at 11375.50,9687.00 has no thermal spokes
+IC1.209 at 9993.70,10245.67 has too few spokes (can fit 1, requires 2)
+IC1.210 at 10033.07,10245.67 has too few spokes (can fit 1, requires 2)
+IC1.230 at 9954.33,10206.30 has too few spokes (can fit 1, requires 2)
+IC1.233 at 10072.44,10206.30 has too few spokes (can fit 1, requires 2)
+IC1.252 at 9954.33,10166.93 has too few spokes (can fit 1, requires 2)
+IC1.255 at 10072.44,10166.93 has too few spokes (can fit 1, requires 2)
+IC1.275 at 9993.70,10127.56 has too few spokes (can fit 1, requires 2)
+IC1.276 at 10033.07,10127.56 has too few spokes (can fit 1, requires 2)
+Via at 10330.00,10344.00 has too few spokes (can fit 1, requires 2)
+Via at 9776.00,9990.00 has too few spokes (can fit 1, requires 2)
+Via at 9776.00,10382.00 has too few spokes (can fit 1, requires 2)
 
 End Of Report.

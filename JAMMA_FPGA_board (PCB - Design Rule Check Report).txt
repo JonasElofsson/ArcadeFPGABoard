@@ -7,48 +7,71 @@ Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-10 01:01:55
-Editing Time:       6632 min
+Last Saved:         2016-01-10 12:14:07
+Editing Time:       6719 min
 Units:              thou (precision 2)
 
 
 Results
 =======
 
-Pad to Shape error (P-C) at (11100.50 10147.00) on layer "Bottom Copper".
-    Error between Component Pad U1.4 and Shape, Gap is 0.00 needs to be 10.00.
-Pad to Shape error (P-C) at (11100.50 9671.00) on layer "Bottom Copper".
-    Error between Component Pad U2.4 and Shape, Gap is 0.00 needs to be 10.00.
-Pad to Shape error (P-C) at (11102.50 10578.00) on layer "Bottom Copper".
-    Error between Component Pad U3.4 and Shape, Gap is 0.00 needs to be 10.00.
-Pad to Via Error (P-V) between (10880.50 10750.00) and (10880.00 10750.00) on Layer "[Top]".
-    Error between Component Pad R65.1 (Net 'N0278') and Via (Net '5V'), Gap is 0.50 needs to be 4.00.
-Pad to Board Error (P-B) between (8587.00 8447.00) and (8562.50 8447.00) on Layer "[All]".
-    Error between Component Pad CONN3.7 and Board, Gap is 22.00 needs to be 25.00.
-Pad to Board Error (P-B) between (8586.61 8042.67) and (8562.50 8042.67) on Layer "[All]".
-    Error between Component Pad CONN4.7 and Board, Gap is 21.61 needs to be 25.00.
-Via to Shape error (V-C) at (11291.00 10337.00) on layer "Bottom Copper".
-    Error between Via (Net '0V') and Shape, Gap is 0.00 needs to be 10.00.
-Via to Shape error (V-C) at (11375.50 9687.00) on layer "Bottom Copper".
-    Error between Via (Net '0V') and Shape, Gap is 0.00 needs to be 10.00.
-Track to Via Error (T-V) between (9897.00 10274.00) and (9897.00 10281.00) on Layer "Layer 3 Copper".
-    Error between Via (Net '1v2') and Track (Net 'CONF_DONE'), Gap is 3.50 needs to be 4.00.
-Track to Via Error (T-V) between (10136.76 10272.43) and (10139.25 10275.81) on Layer "Layer 3 Copper".
-    Error between Via (Net '1v2') and Track (Net 'CONF_DONE'), Gap is 0.70 needs to be 4.00.
-Via to Shape error (V-C) at (10915.00 10349.50) on layer "Bottom Copper".
-    Error between Via (Net 'VIDEO_R') and Shape, Gap is 0.00 needs to be 10.00.
-Component to Board error (Cm-B) at (8344.61 8092.67) on layer "[Top]".
-    CONN4.
-Component to Component error (Cm-Cm) at (7925.00 9550.00) on layer "[Top]".
-    C32 - C37, Gap is 0.00.
-Component to Component error (Cm-Cm) at (7950.00 9050.00) on layer "[Top]".
-    C32 - C34, Gap is 0.00.
-Component to Board error (Cm-B) at (8345.00 8397.00) on layer "[Bottom]".
-    CONN3.
-Component to Component error (Cm-Cm) at (8235.00 11617.50) on layer "[Bottom]".
-    C26 - IC31, Gap is 0.00.
+Gap in Net "0V" between (7642.50,8350.00) and (8650.00,10761.50) 
+    0V.
+Gap in Net "0V" between (10329.65,10423.65) and (10207.19,10398.00) 
+    0V.
+Gap in Net "0V" between (11800.00,9134.50) and (11857.50,9134.50) 
+    0V.
+Gap in Net "0V" between (10440.35,9791.65) and (10386.40,10019.96) 
+    0V.
+Gap in Net "0V" between (9735.00,10026.00) and (9776.00,9990.00) 
+    0V.
+Gap in Net "0V" between (9914.96,10285.04) and (9954.33,10324.41) 
+    0V.
+Gap in Net "0V" between (9727.00,10341.00) and (9776.00,10382.00) 
+    0V.
+Gap in Net "0V" between (7642.50,8350.00) and (9085.50,8591.50) 
+    0V.
+Gap in Net "0V" between (7642.50,8350.00) and (11757.00,8247.00) 
+    0V.
+Gap in Net "0V" between (11757.00,8247.00) and (11756.61,8242.67) 
+    0V.
+Gap in Net "0V" between (11757.00,8247.00) and (11912.61,8242.67) 
+    0V.
+Gap in Net "0V" between (11912.61,8242.67) and (11913.00,8247.00) 
+    0V.
+Gap in Net "0V" between (7642.50,8350.00) and (9105.00,8247.00) 
+    0V.
+Gap in Net "0V" between (7977.50,11287.50) and (7792.50,11287.50) 
+    0V.
+Gap in Net "0V" between (7642.50,8350.00) and (9728.61,8242.67) 
+    0V.
+Gap in Net "3v3" between (10388.00,10628.00) and (10435.00,10900.00) 
+    3v3.
+Gap in Net "3v3" between (9250.00,9562.50) and (9397.50,9259.50) 
+    3v3.
+Gap in Net "3v3" between (9619.52,11486.81) and (9175.00,11434.50) 
+    3v3.
+Gap in Net "5V" between (9420.00,8649.50) and (9482.50,8649.50) 
+    5V.
+Gap in Net "5V" between (9420.00,8649.50) and (9200.50,8526.50) 
+    5V.
+Single pin net J_LOCKOUT1 on CONN3.9 at 8949.00,8247.00
+Single pin net J_LOCKOUT2 on CONN4.9 at 8948.61,8242.67
+Gap in Net "J_SPKR+" between (9104.61,8242.67) and (8162.50,9200.00) 
+    J_SPKR+.
+Gap in Net "SOUND" between (9787.50,11675.00) and (8545.00,10925.00) 
+    SOUND.
+Gap in Net "VCCA" between (9796.85,10363.78) and (8691.00,10721.50) 
+    VCCA.
+Gap in Net "VCCA" between (8691.00,10721.50) and (8686.00,11021.50) 
+    VCCA.
+Gap in Net "VCCA" between (8686.00,11021.50) and (8686.00,11121.50) 
+    VCCA.
+Gap in Net "VCCA" between (8686.00,11121.50) and (8699.00,11445.50) 
+    VCCA.
+Dangling Track from (9862.00,10025.00) to (9850.00,10065.00) on layer Bottom Copper
 
-Number of errors found : 16
+Number of errors found : 29
 
 
 Settings
@@ -59,13 +82,13 @@ Spacings
 
 =========
 
-Tracks        Yes
-Pads and Vias Yes
-Shapes        Yes
-Text          Yes
-Board         Yes
-Drills        Yes
-Components    Yes
+Tracks        No
+Pads and Vias No
+Shapes        No
+Text          No
+Board         No
+Drills        No
+Components    No
 
 
 Manufacturing
@@ -88,8 +111,8 @@ Nets
 
 =====
 
-Net Completion               No
-Dangling Tracks              No
+Net Completion               Yes
+Dangling Tracks              Yes
 Net Track Length Differences No
 
 

@@ -7,16 +7,11 @@ Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-10 00:29:50
-Editing Time:       6609 min
+Last Saved:         2016-01-10 12:00:40
+Editing Time:       6712 min
 Units:              thou (precision 2)
 
-Changed component reference "C5" from component "Capacitor", package "0805" to component "Capacitor", package "0603".
-
-Renamed component reference "C2" to "C2".
-
-
-Connected pin "C2-1" to net "1v2".
+Connected pin "IC1-465" to net "VIDEO_SYNC".
 
 
 End Of Report.

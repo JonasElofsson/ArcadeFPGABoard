@@ -2,16 +2,21 @@ Forward Design Changes Report
 -----------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Forward Design Changes Report).txt
-Report Written:     Saturday, January 09, 2016
+Report Written:     Sunday, January 10, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-09 17:08:19
-Editing Time:       6162 min
+Last Saved:         2016-01-10 00:29:50
+Editing Time:       6609 min
 Units:              thou (precision 2)
 
-Connected pin "IC1-353" to net "CON8_4".
+Changed component reference "C5" from component "Capacitor", package "0805" to component "Capacitor", package "0603".
+
+Renamed component reference "C2" to "C2".
+
+
+Connected pin "C2-1" to net "1v2".
 
 
 End Of Report.

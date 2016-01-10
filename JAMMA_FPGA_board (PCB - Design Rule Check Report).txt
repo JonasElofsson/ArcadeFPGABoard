@@ -2,13 +2,13 @@ Design Rule Check Report
 ------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Design Rule Check Report).txt
-Report Written:     Saturday, January 09, 2016
+Report Written:     Sunday, January 10, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-09 10:01:57
-Editing Time:       5754 min
+Last Saved:         2016-01-10 01:01:55
+Editing Time:       6632 min
 Units:              thou (precision 2)
 
 
@@ -21,46 +21,34 @@ Pad to Shape error (P-C) at (11100.50 9671.00) on layer "Bottom Copper".
     Error between Component Pad U2.4 and Shape, Gap is 0.00 needs to be 10.00.
 Pad to Shape error (P-C) at (11102.50 10578.00) on layer "Bottom Copper".
     Error between Component Pad U3.4 and Shape, Gap is 0.00 needs to be 10.00.
+Pad to Via Error (P-V) between (10880.50 10750.00) and (10880.00 10750.00) on Layer "[Top]".
+    Error between Component Pad R65.1 (Net 'N0278') and Via (Net '5V'), Gap is 0.50 needs to be 4.00.
 Pad to Board Error (P-B) between (8587.00 8447.00) and (8562.50 8447.00) on Layer "[All]".
     Error between Component Pad CONN3.7 and Board, Gap is 22.00 needs to be 25.00.
 Pad to Board Error (P-B) between (8586.61 8042.67) and (8562.50 8042.67) on Layer "[All]".
     Error between Component Pad CONN4.7 and Board, Gap is 21.61 needs to be 25.00.
-Track to Pad Error (T-P) between (8175.00 11707.50) and (8175.00 11700.00) on Layer "Layer 2 Copper".
-    Error between Component Pad C28.1 (Net 'N0816') and Track (Net 'N0818'), Gap is 0.00 needs to be 4.00.
-Via to Via Error (V-V) between (10099.31 10652.50) and (10106.19 10646.00) on Layer "[All]".
-    Error between Via (Net 'CON5_12') and Via (Net 'CON5_13'), Gap is 9.47 needs to be 10.00.
-Via to Via Error (V-V) between (10117.96 10645.83) and (10125.04 10652.17) on Layer "[All]".
-    Error between Via (Net 'CON5_13') and Via (Net 'CON5_14'), Gap is 9.50 needs to be 10.00.
-Via to Via Error (V-V) between (10137.11 10652.33) and (10144.39 10646.17) on Layer "[All]".
-    Error between Via (Net 'CON5_14') and Via (Net 'CON5_15'), Gap is 9.55 needs to be 10.00.
+Via to Shape error (V-C) at (11291.00 10337.00) on layer "Bottom Copper".
+    Error between Via (Net '0V') and Shape, Gap is 0.00 needs to be 10.00.
+Via to Shape error (V-C) at (11375.50 9687.00) on layer "Bottom Copper".
+    Error between Via (Net '0V') and Shape, Gap is 0.00 needs to be 10.00.
+Track to Via Error (T-V) between (9897.00 10274.00) and (9897.00 10281.00) on Layer "Layer 3 Copper".
+    Error between Via (Net '1v2') and Track (Net 'CONF_DONE'), Gap is 3.50 needs to be 4.00.
+Track to Via Error (T-V) between (10136.76 10272.43) and (10139.25 10275.81) on Layer "Layer 3 Copper".
+    Error between Via (Net '1v2') and Track (Net 'CONF_DONE'), Gap is 0.70 needs to be 4.00.
+Via to Shape error (V-C) at (10915.00 10349.50) on layer "Bottom Copper".
+    Error between Via (Net 'VIDEO_R') and Shape, Gap is 0.00 needs to be 10.00.
 Component to Board error (Cm-B) at (8344.61 8092.67) on layer "[Top]".
     CONN4.
-Component to Component error (Cm-Cm) at (7912.50 9525.00) on layer "[Top]".
-    C37 - C32, Gap is 0.00.
+Component to Component error (Cm-Cm) at (7925.00 9550.00) on layer "[Top]".
+    C32 - C37, Gap is 0.00.
 Component to Component error (Cm-Cm) at (7950.00 9050.00) on layer "[Top]".
-    C34 - C32, Gap is 0.00.
-Component to Component error (Cm-Cm) at (8235.00 11617.50) on layer "[Bottom]".
-    C26 - IC31, Gap is 0.00.
+    C32 - C34, Gap is 0.00.
 Component to Board error (Cm-B) at (8345.00 8397.00) on layer "[Bottom]".
     CONN3.
-Component to Board error (Cm-B) at (10363.00 12641.00) on layer "[Bottom]".
-    C6.
-Component to Board error (Cm-B) at (9886.50 13010.50) on layer "[Bottom]".
-    C19.
-Component to Board error (Cm-B) at (9812.00 12224.50) on layer "[Bottom]".
-    C13.
-Component to Board error (Cm-B) at (9797.00 12509.00) on layer "[Bottom]".
-    C12.
-Component to Board error (Cm-B) at (9915.00 12461.00) on layer "[Bottom]".
-    C10.
-Component to Board error (Cm-B) at (10499.00 12509.00) on layer "[Bottom]".
-    C2.
-Component to Board error (Cm-B) at (10273.00 12417.00) on layer "[Bottom]".
-    C4.
-Component to Board error (Cm-B) at (10047.00 12539.00) on layer "[Bottom]".
-    C3.
+Component to Component error (Cm-Cm) at (8235.00 11617.50) on layer "[Bottom]".
+    C26 - IC31, Gap is 0.00.
 
-Number of errors found : 22
+Number of errors found : 16
 
 
 Settings

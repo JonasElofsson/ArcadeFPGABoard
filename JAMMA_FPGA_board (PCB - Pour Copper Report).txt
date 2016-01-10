@@ -2,14 +2,18 @@ Pour Copper Report
 ------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Pour Copper Report).txt
-Report Written:     Saturday, January 09, 2016
+Report Written:     Sunday, January 10, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-09 10:17:59
-Editing Time:       5770 min
+Last Saved:         2016-01-10 00:41:46
+Editing Time:       6614 min
 Units:              thou (precision 2)
 
+C12.1 at 9850.00,10025.00 has too few spokes (can fit 1, requires 2)
+Via at 10330.00,10344.00 has no thermal spokes
+Via at 11291.00,10337.00 has no thermal spokes
+Via at 11375.50,9687.00 has no thermal spokes
 
 End Of Report.

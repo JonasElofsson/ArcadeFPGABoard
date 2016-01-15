@@ -2,13 +2,13 @@ Design Rule Check Report
 ------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Design Rule Check Report).txt
-Report Written:     Thursday, January 14, 2016
+Report Written:     Friday, January 15, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-14 19:47:49
-Editing Time:       8584 min
+Last Saved:         2016-01-15 21:15:17
+Editing Time:       8846 min
 Units:              thou (precision 2)
 
 

@@ -2,16 +2,18 @@ Forward Design Changes Report
 -----------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Forward Design Changes Report).txt
-Report Written:     Tuesday, January 12, 2016
+Report Written:     Friday, January 15, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-12 23:45:57
-Editing Time:       7154 min
+Last Saved:         2016-01-15 21:05:10
+Editing Time:       8836 min
 Units:              thou (precision 2)
 
-Connected pin "IC1-309" to net "SF_CS".
+Disconnected pin "IC1-474" from net "CON7_13".
+
+Connected pin "IC1-472" to net "CON7_13".
 
 
 End Of Report.

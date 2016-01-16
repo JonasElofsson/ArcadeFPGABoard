@@ -7,8 +7,8 @@ Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-16 16:00:06
-Editing Time:       9065 min
+Last Saved:         2016-01-16 16:46:00
+Editing Time:       9100 min
 Units:              thou (precision 2)
 
 
@@ -149,6 +149,7 @@ Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Top Solder Mask.gbr
     D138   Rectangle 13.00 X 22.00  Rotation 90
     D139   Rectangle 26.00 X 52.00
     D140   Rectangle 13.00 X 22.00
+    D146   Round 120.00
 
 Gerber Output
 =============
@@ -327,6 +328,7 @@ Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Bottom Solder Mask.gbr
     D85    Rectangle 50.00 X 100.00
     D86    Rectangle 228.00 X 244.00
     D87    Rectangle 63.00 X 118.00
+    D146   Round 120.00
 
 Gerber Output
 =============
@@ -410,8 +412,9 @@ Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Drill Data - [Through Hol
     Tool  Size         Count   ID
     ------------------------------------
     T001  000.02500 in 1
+    T002  000.12000 in 4     S
     ------------------------------------
-    Total              1
+    Total              5
     ------------------------------------
 
 
@@ -442,6 +445,7 @@ Drill Ident Drawing
     47    Y      100  Round N
     8     Y      100  Round P
     10    Y      100  Round Q
+    120          100  Round S
 
     D-Code Shape  (thou)
     -----------------------

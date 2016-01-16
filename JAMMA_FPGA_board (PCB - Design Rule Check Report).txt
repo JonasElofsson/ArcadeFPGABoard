@@ -2,13 +2,13 @@ Design Rule Check Report
 ------------------------
 
 Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - Design Rule Check Report).txt
-Report Written:     Friday, January 15, 2016
+Report Written:     Saturday, January 16, 2016
 Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
 Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
 Design Title:       
 Created:            2015-11-15 16:07:01
-Last Saved:         2016-01-15 21:15:17
-Editing Time:       8846 min
+Last Saved:         2016-01-16 16:40:08
+Editing Time:       9098 min
 Units:              thou (precision 2)
 
 
@@ -25,12 +25,12 @@ Pad to Board Error (P-B) between (8587.00 8447.00) and (8562.50 8447.00) on Laye
     Error between Component Pad CONN3.7 and Board, Gap is 22.00 needs to be 25.00.
 Pad to Board Error (P-B) between (8586.61 8042.67) and (8562.50 8042.67) on Layer "[All]".
     Error between Component Pad CONN4.7 and Board, Gap is 21.61 needs to be 25.00.
-Component to Board error (Cm-B) at (8344.61 8092.67) on layer "[Top]".
-    CONN4.
 Component to Component error (Cm-Cm) at (7925.00 9550.00) on layer "[Top]".
     C32 - C37, Gap is 0.00.
 Component to Component error (Cm-Cm) at (7950.00 9050.00) on layer "[Top]".
     C32 - C34, Gap is 0.00.
+Component to Board error (Cm-B) at (8344.61 8092.67) on layer "[Top]".
+    CONN4.
 Component to Board error (Cm-B) at (8345.00 8397.00) on layer "[Bottom]".
     CONN3.
 Component to Component error (Cm-Cm) at (8235.00 11617.50) on layer "[Bottom]".

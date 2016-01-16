@@ -1,0 +1,451 @@
+PLOT REPORT
+-----------
+
+Report File:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board (PCB - PLOT REPORT).txt
+Report Written:     Saturday, January 16, 2016
+Project Path:       Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.prj
+Design Path:        Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.pcb
+Design Title:       
+Created:            2015-11-15 16:07:01
+Last Saved:         2016-01-16 16:00:06
+Editing Time:       9065 min
+Units:              thou (precision 2)
+
+
+Device Settings
+===============
+
+
+Gerber Settings
+===============
+
+    Leading zero suppression.
+    G01 assumed throughout.
+    Line termination <*> <CR> <LF>.
+    2.5 format absolute inches.
+    Format commands defined in Gerber file.
+    Aperture table defined in Gerber file.
+    Hardware arcs allowed.
+
+
+Drill Settings
+==============
+
+    Excellon Format 1    Format 3.5 absolute in mm.
+    No zero suppression.
+
+
+Plots Output
+============
+
+    Plot Job: "Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board.mop"
+
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Top Silkscreen.gbr
+
+    Layers:
+    ------------------
+    Top Silkscreen
+
+    D-Code Shape  (thou)
+    -----------------------
+    D70    Round 20.00
+    D24    Round 8.00
+    D72    Round 5.00
+    D135   Round 10.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Documentation.gbr
+
+    Layers:
+    -----------------
+    Documentation
+
+    D-Code Shape  (thou)
+    -----------------------
+    D72    Round 5.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Top Copper.gbr
+
+    Layers:
+    ------------------
+    Top Copper
+    Board Outlines
+
+    D-Code Shape  (thou)
+    ----------------------------------------------
+    D10    Square 60.00
+    D11    Round 60.00
+    D12    Round 60.00
+    D13    Round 70.00
+    D14    Round 60.00
+    D15    Round 75.00
+    D16    Round 75.00
+    D17    Round 100.00
+    D18    Oval 60.00 X 110.00  Rotation 90
+    D19    Round 70.00
+    D70    Round 20.00
+    D71    Round 16.00
+    D20    Round 24.00
+    D21    Round 56.00
+    D22    Round 48.00
+    D23    Round 25.00
+    D25    Round 12.00
+    D26    Round 9.00
+    D27    Round 7.00
+    D28    Round 15.00
+    D29    Round 50.00
+    D72    Round 5.00
+    D75    Rectangle 55.00 X 60.00
+    D76    Rectangle 39.37 X 42.91  Rotation 90
+    D79    Rectangle 39.37 X 42.91
+    D81    Rectangle 55.00 X 60.00  Rotation 90
+    D84    Rectangle 100.00 X 400.00
+    D85    Rectangle 50.00 X 100.00
+    D88    Round 40.00
+    D136   Round 20.00
+    D137   Rectangle 16.00 X 40.00  Rotation 90
+    D138   Rectangle 13.00 X 22.00  Rotation 90
+    D139   Rectangle 26.00 X 52.00
+    D140   Rectangle 13.00 X 22.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Top Solder Mask.gbr
+
+    Layers:
+    -------------------
+    Top Solder Mask
+
+    D-Code Shape  (thou)
+    ----------------------------------------------
+    D10    Square 60.00
+    D11    Round 60.00
+    D12    Round 60.00
+    D13    Round 70.00
+    D14    Round 60.00
+    D15    Round 75.00
+    D16    Round 75.00
+    D17    Round 100.00
+    D18    Oval 60.00 X 110.00  Rotation 90
+    D19    Round 70.00
+    D75    Rectangle 55.00 X 60.00
+    D76    Rectangle 39.37 X 42.91  Rotation 90
+    D79    Rectangle 39.37 X 42.91
+    D81    Rectangle 55.00 X 60.00  Rotation 90
+    D84    Rectangle 100.00 X 400.00
+    D85    Rectangle 50.00 X 100.00
+    D136   Round 20.00
+    D137   Rectangle 16.00 X 40.00  Rotation 90
+    D138   Rectangle 13.00 X 22.00  Rotation 90
+    D139   Rectangle 26.00 X 52.00
+    D140   Rectangle 13.00 X 22.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Top Paste Mask.gbr
+
+    Layers:
+    ------------------
+    Top Paste Mask
+
+    D-Code Shape  (thou)
+    ----------------------------------------------
+    D122   Rectangle 49.00 X 54.00
+    D123   Rectangle 33.37 X 36.91  Rotation 90
+    D126   Rectangle 33.37 X 36.91
+    D128   Rectangle 49.00 X 54.00  Rotation 90
+    D131   Rectangle 94.00 X 394.00
+    D132   Rectangle 44.00 X 94.00
+    D141   Round 14.00
+    D142   Rectangle 10.00 X 34.00  Rotation 90
+    D143   Rectangle 7.00 X 16.00  Rotation 90
+    D144   Rectangle 20.00 X 46.00
+    D145   Rectangle 7.00 X 16.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Layer 2 Copper.gbr
+
+    Layers:
+    ------------------
+    Layer 2 Copper
+
+    D-Code Shape  (thou)
+    ------------------------------------------
+    D10    Square 60.00
+    D11    Round 60.00
+    D12    Round 60.00
+    D13    Round 70.00
+    D14    Round 60.00
+    D15    Round 75.00
+    D16    Round 75.00
+    D17    Round 100.00
+    D18    Oval 60.00 X 110.00  Rotation 90
+    D19    Round 70.00
+    D70    Round 20.00
+    D71    Round 16.00
+    D20    Round 24.00
+    D21    Round 56.00
+    D22    Round 48.00
+    D23    Round 25.00
+    D26    Round 9.00
+    D27    Round 7.00
+    D88    Round 40.00
+    D89    Round 45.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Layer 3 Copper.gbr
+
+    Layers:
+    ------------------
+    Layer 3 Copper
+
+    D-Code Shape  (thou)
+    ------------------------------------------
+    D10    Square 60.00
+    D11    Round 60.00
+    D12    Round 60.00
+    D13    Round 70.00
+    D14    Round 60.00
+    D15    Round 75.00
+    D16    Round 75.00
+    D17    Round 100.00
+    D18    Oval 60.00 X 110.00  Rotation 90
+    D19    Round 70.00
+    D70    Round 20.00
+    D71    Round 16.00
+    D20    Round 24.00
+    D21    Round 56.00
+    D22    Round 48.00
+    D23    Round 25.00
+    D24    Round 8.00
+    D25    Round 12.00
+    D26    Round 9.00
+    D27    Round 7.00
+    D28    Round 15.00
+    D29    Round 50.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Bottom Copper.gbr
+
+    Layers:
+    -----------------
+    Bottom Copper
+
+    D-Code Shape  (thou)
+    ------------------------------------------------
+    D10    Square 60.00
+    D11    Round 60.00
+    D12    Round 60.00
+    D13    Round 70.00
+    D14    Round 60.00
+    D15    Round 75.00
+    D16    Round 75.00
+    D17    Round 100.00
+    D18    Oval 60.00 X 110.00  Rotation 90
+    D19    Round 70.00
+    D70    Round 20.00
+    D71    Round 16.00
+    D20    Round 24.00
+    D21    Round 56.00
+    D22    Round 48.00
+    D23    Round 25.00
+    D24    Round 8.00
+    D25    Round 12.00
+    D26    Round 9.00
+    D27    Round 7.00
+    D28    Round 15.00
+    D29    Round 50.00
+    D72    Round 5.00
+    D73    Rectangle 59.00 X 79.00  Rotation 90
+    D74    Rectangle 79.00 X 160.00
+    D75    Rectangle 55.00 X 60.00
+    D76    Rectangle 39.37 X 42.91  Rotation 90
+    D77    Rectangle 228.00 X 244.00  Rotation 90
+    D78    Rectangle 63.00 X 118.00  Rotation 90
+    D79    Rectangle 39.37 X 42.91
+    D80    Rectangle 47.00 X 55.00
+    D81    Rectangle 55.00 X 60.00  Rotation 90
+    D82    Rectangle 40.00 X 48.00  Rotation 90
+    D83    Rectangle 25.00 X 80.00  Rotation 90
+    D84    Rectangle 100.00 X 400.00
+    D85    Rectangle 50.00 X 100.00
+    D86    Rectangle 228.00 X 244.00
+    D87    Rectangle 63.00 X 118.00
+    D88    Round 40.00
+    D89    Round 45.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Bottom Solder Mask.gbr
+
+    Layers:
+    ----------------------
+    Bottom Solder Mask
+
+    D-Code Shape  (thou)
+    ------------------------------------------------
+    D10    Square 60.00
+    D11    Round 60.00
+    D12    Round 60.00
+    D13    Round 70.00
+    D14    Round 60.00
+    D15    Round 75.00
+    D16    Round 75.00
+    D17    Round 100.00
+    D18    Oval 60.00 X 110.00  Rotation 90
+    D19    Round 70.00
+    D73    Rectangle 59.00 X 79.00  Rotation 90
+    D74    Rectangle 79.00 X 160.00
+    D75    Rectangle 55.00 X 60.00
+    D76    Rectangle 39.37 X 42.91  Rotation 90
+    D77    Rectangle 228.00 X 244.00  Rotation 90
+    D78    Rectangle 63.00 X 118.00  Rotation 90
+    D79    Rectangle 39.37 X 42.91
+    D80    Rectangle 47.00 X 55.00
+    D81    Rectangle 55.00 X 60.00  Rotation 90
+    D82    Rectangle 40.00 X 48.00  Rotation 90
+    D83    Rectangle 25.00 X 80.00  Rotation 90
+    D84    Rectangle 100.00 X 400.00
+    D85    Rectangle 50.00 X 100.00
+    D86    Rectangle 228.00 X 244.00
+    D87    Rectangle 63.00 X 118.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Bottom Paste Mask.gbr
+
+    Layers:
+    ---------------------
+    Bottom Paste Mask
+
+    D-Code Shape  (thou)
+    ------------------------------------------------
+    D120   Rectangle 53.00 X 73.00  Rotation 90
+    D121   Rectangle 73.00 X 154.00
+    D122   Rectangle 49.00 X 54.00
+    D123   Rectangle 33.37 X 36.91  Rotation 90
+    D124   Rectangle 222.00 X 238.00  Rotation 90
+    D125   Rectangle 57.00 X 112.00  Rotation 90
+    D126   Rectangle 33.37 X 36.91
+    D127   Rectangle 41.00 X 49.00
+    D128   Rectangle 49.00 X 54.00  Rotation 90
+    D129   Rectangle 34.00 X 42.00  Rotation 90
+    D130   Rectangle 19.00 X 74.00  Rotation 90
+    D131   Rectangle 94.00 X 394.00
+    D132   Rectangle 44.00 X 94.00
+    D133   Rectangle 222.00 X 238.00
+    D134   Rectangle 57.00 X 112.00
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Bottom Silkscreen.gbr
+
+    Layers:
+    ---------------------
+    Bottom Silkscreen
+
+    D-Code Shape  (thou)
+    -----------------------
+    D24    Round 8.00
+    D72    Round 5.00
+    D135   Round 10.00
+
+NC Drill Output
+===============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Drill Data - [Through Hole].drl
+
+    Output:
+    ---------------------------
+    Plated Round Drill Holes
+    Plated Slots
+    Plated Board Outlines
+
+    Tool  Size         Count   ID
+    ------------------------------------
+    T001  000.00800 in 215   P
+    T002  000.01000 in 1     Q
+    T003  000.01200 in 87    L
+    T004  000.02400 in 25    H
+    T005  000.03200 in 40    A
+    T006  000.03300 in 2     G
+    T007  000.03500 in 4     D
+    T008  000.04000 in 92    E
+    T009  000.04200 in 6     C
+    T010  000.04500 in 3     K
+    T011  000.04700 in 5     N
+    T012  000.08000 in 5     I
+    ------------------------------------
+    Total              485
+    ------------------------------------
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Drill Data - [Through Hole] (Unplated).drl
+
+    Output:
+    -----------------------------
+    Unplated Round Drill Holes
+    Unplated Slots
+    Unplated Board Outlines
+
+    Tool  Size         Count   ID
+    ------------------------------------
+    T001  000.02500 in 1
+    ------------------------------------
+    Total              1
+    ------------------------------------
+
+
+Gerber Output
+=============
+
+Z:\home\jonas\PCBs\JAMMA_FPGA_board\JAMMA_FPGA_board - Drill Ident Drawing - [Through Hole].gbr
+
+    Layers:
+    ------------------
+    [Through Hole]
+
+
+Drill Ident Drawing
+===================
+
+    Drill Plated Size Shape ID
+    -----------------------------------
+    32    Y      100  Round A
+    42    Y      100  Round C
+    35    Y      100  Round D
+    40    Y      100  Round E
+    33    Y      100  Round G
+    24    Y      100  Round H
+    80    Y      100  Round I
+    45    Y      100  Round K
+    12    Y      100  Round L
+    47    Y      100  Round N
+    8     Y      100  Round P
+    10    Y      100  Round Q
+
+    D-Code Shape  (thou)
+    -----------------------
+    D17    Round 100.00
+    D72    Round 5.00
+
+End Of Report.
